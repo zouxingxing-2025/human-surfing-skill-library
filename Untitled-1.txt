@@ -1,0 +1,2 @@
+d:\备份\OpenClaw\install-yuanchu.ps1
+\install-yuanchu.ps1
